@@ -16,10 +16,6 @@
 
 </div>
 
----
-
-### 🐍 GitHub Contribution Matrix & Activity Snake
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/KayraYavuz/KayraYavuz/main/assets/snake.svg" width="100%" alt="Kayra Contribution Snake" />
 </div>
