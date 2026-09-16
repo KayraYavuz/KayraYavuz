@@ -3,7 +3,7 @@
 # ⚡ Kayra Yavuz
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Kayra+Yavuz+%F0%9F%91%8B;CERN+Technical+Student+%E2%80%A2+Particle+Physics+DAQ+%26+Telemetry;Google+Associate+Cloud+Engineer+(GCP+ACE)+%E2%98%81%EF%B8%8F;Enterprise+Systems%3A+Goldora+CRM+%26+Master+Group+Task+Manager;FinTech+Infrastructure+(Safiron+Pay)+%26+EdTech+(Academina);NIST+Post-Quantum+Cryptography+%26+Deep+Learning+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Kayra+Yavuz+%F0%9F%91%8B;CERN+Technical+Student+%E2%80%A2+Particle+Physics+DAQ+%26+Telemetry;Google+Associate+Cloud+Engineer+(GCP+ACE)+%E2%98%81%EF%B8%8F;FinTech+Infrastructure+(Safiron+Pay)+%26+IoT+(Yavuz+Lock);NIST+Post-Quantum+Cryptography+%26+Deep+Learning+Security;Enterprise+Platforms%3A+Goldora+CRM+%26+Master+Group+Task+Manager" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -53,9 +53,65 @@
 
 ---
 
-### 🏢 Enterprise & Flagship Engineering Showcase
+### 🏆 Engineering Showcase & Featured Systems
 
 <table>
+  <!-- TOP ROW: Constellation-DAQ & Yavuz Lock -->
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">📡 Constellation-DAQ & Telemetry</h3>
+      <p align="center">
+        <a href="https://github.com/KayraYavuz/Constellation-DAQ">
+          <img src="https://img.shields.io/badge/Repo-Constellation--DAQ-ff007a?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li><b>High-Throughput DAQ:</b> Real-time distributed data acquisition and telemetry pipeline built for particle physics detector setups.</li>
+        <li><b>Streaming Architecture:</b> Low-latency message queuing with Kafka, ZeroMQ, Prometheus instrumentation, and optimized C++ kernels.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🔐 Smart Home & Yavuz Lock</h3>
+      <p align="center">
+        <a href="https://github.com/KayraYavuz/Smart-Home-App">
+          <img src="https://img.shields.io/badge/Repo-Smart--Home--App-EA4335?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li><b>IoT Hardware Integration:</b> BLE (Bluetooth Low Energy) embedded smart lock mechanism with cryptographic authentication.</li>
+        <li><b>Mobile Hub:</b> Flutter mobile client with real-time device state synchronization, biometric unlock, and secure access logs.</li>
+      </ul>
+    </td>
+  </tr>
+  <!-- MIDDLE ROW: Post-Quantum Cryptography & Safiron Pay -->
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🛡️ NIST Post-Quantum Cryptography & ML</h3>
+      <p align="center">
+        <a href="https://github.com/KayraYavuz/Post-Quantum-Cryptography-ML-">
+          <img src="https://img.shields.io/badge/Repo-Post--Quantum--Cryptography--ML--7928CA?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li><b>PyTorch DLSCA 1D-CNN:</b> Deep learning side-channel attack engine recovering ML-KEM secret keys (Guessing Entropy = 1.0).</li>
+        <li><b>Constant-Time Verification:</b> TVLA Welch's t-test and assembly analyzer for KyberSlash (CVE-2024-37880).</li>
+        <li><b>CycloneDX 1.6 CBOM:</b> Automated cryptographic bill-of-materials auditor and real-time dashboard on FastAPI.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">💳 Safiron Pay</h3>
+      <p align="center">
+        <a href="https://github.com/KayraYavuz/Safiron-Hawale">
+          <img src="https://img.shields.io/badge/Repo-Safiron--Pay-3ECF8E?style=for-the-badge&logo=github&logoColor=black" />
+        </a>
+      </p>
+      <ul>
+        <li><b>FinTech Infrastructure:</b> High-reliability payment engine hosted on GCP Cloud Run with Supabase real-time backend.</li>
+        <li><b>Transaction Ledger:</b> ACID-compliant double-entry ledger architecture, robust auditing pipelines, and Flutter mobile client.</li>
+      </ul>
+    </td>
+  </tr>
+  <!-- BOTTOM ROW: Goldora CRM & Master Group Task Manager -->
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🏢 Goldora CRM</h3>
@@ -75,57 +131,6 @@
       <ul>
         <li><b>Operations Orchestration:</b> Enterprise task & resource management system built for multi-department project tracking.</li>
         <li><b>Real-Time Collaboration:</b> WebSockets-powered synchronized Kanban workflows, role-based access control, and SLA deadline triggers.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🎓 Academina</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/EdTech-Academina_Platform-00FF87?style=for-the-badge&logo=google-classroom&logoColor=black" />
-      </p>
-      <ul>
-        <li><b>Educational Ecosystem:</b> Interactive platform connecting students, mentors, and academic tracking workflows.</li>
-        <li><b>Smart Scheduling:</b> Automated curriculum milestone tracking, interactive resource delivery, and mentorship pipelines.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">💳 Safiron Pay (Hawale FinTech)</h3>
-      <p align="center">
-        <a href="https://github.com/KayraYavuz/Safiron-Hawale">
-          <img src="https://img.shields.io/badge/Repo-Safiron--Hawale-3ECF8E?style=for-the-badge&logo=github&logoColor=black" />
-        </a>
-      </p>
-      <ul>
-        <li><b>FinTech Infrastructure:</b> High-reliability payment engine hosted on GCP Cloud Run with Supabase real-time backend.</li>
-        <li><b>Hawale Reconciliation:</b> ACID-compliant double-entry ledger, transaction auditing, and cross-platform Flutter client.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🛡️ NIST Post-Quantum Cryptography & ML</h3>
-      <p align="center">
-        <a href="https://github.com/KayraYavuz/Post-Quantum-Cryptography-ML-">
-          <img src="https://img.shields.io/badge/Repo-Post--Quantum--Cryptography--ML--7928CA?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <ul>
-        <li><b>PyTorch DLSCA 1D-CNN:</b> Deep learning side-channel attack engine recovering ML-KEM secret keys (Guessing Entropy = 1.0).</li>
-        <li><b>Constant-Time Verification:</b> TVLA Welch's t-test and assembly analyzer for KyberSlash (CVE-2024-37880).</li>
-        <li><b>CycloneDX 1.6 CBOM:</b> Automated compliance auditor and real-time dashboard on FastAPI.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🔐 Smart Home & Yavuz Lock</h3>
-      <p align="center">
-        <a href="https://github.com/KayraYavuz/Smart-Home-App">
-          <img src="https://img.shields.io/badge/Repo-Smart--Home--App-EA4335?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <ul>
-        <li><b>IoT Hardware Integration:</b> BLE (Bluetooth Low Energy) embedded smart lock mechanism with cryptographic authentication.</li>
-        <li><b>Mobile Hub:</b> Flutter mobile app with real-time state synchronization, biometric unlock, and access logs.</li>
       </ul>
     </td>
   </tr>
