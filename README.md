@@ -3,12 +3,14 @@
 # ⚡ Kayra Yavuz
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Kayra+Yavuz+%F0%9F%91%8B;Computer+Engineering+Student+%26+Cloud+Architect+%E2%98%81%EF%B8%8F;Building+High-Throughput+Distributed+Systems+%26+eBPF;FinTech+Infrastructure+(Safiron+Pay)+%26+IoT+Ecosystems;Post-Quantum+Cryptography+%26+ML-Driven+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00F2FE&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Kayra+Yavuz+%F0%9F%91%8B;CERN+Technical+Student+%E2%80%A2+Particle+Physics+DAQ+%26+Telemetry;Google+Associate+Cloud+Engineer+(GCP+ACE)+%E2%98%81%EF%B8%8F;Enterprise+Systems%3A+Goldora+CRM+%26+Master+Group+Task+Manager;FinTech+Infrastructure+(Safiron+Pay)+%26+EdTech+(Academina);NIST+Post-Quantum+Cryptography+%26+Deep+Learning+Security" alt="Typing SVG" />
 </a>
 
 <p align="center">
-  <a href="mailto:ahmetkayrayavuz@gmail.com"><img src="https://img.shields.io/badge/Email-ahmetkayrayavuz%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://cloud.google.com"><img src="https://img.shields.io/badge/Google_Cloud-Associate_Cloud_Engineer-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" /></a>
+  <a href="https://home.cern"><img src="https://img.shields.io/badge/CERN-Technical_Student_%2F_DAQ-0053A0?style=for-the-badge&logo=cern&logoColor=white" /></a>
   <a href="https://linkedin.com/in/kayrayavuz"><img src="https://img.shields.io/badge/LinkedIn-Kayra_Yavuz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:ahmetkayrayavuz@gmail.com"><img src="https://img.shields.io/badge/Email-ahmetkayrayavuz%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/KayraYavuz"><img src="https://komarev.com/ghpvc/?username=KayraYavuz&style=for-the-badge&color=00f2fe&label=PROFILE+VIEWS" /></a>
 </p>
 
@@ -16,27 +18,126 @@
 
 ---
 
-### 🚀 About Me
+### 🐍 GitHub Contribution Matrix & Activity Snake
 
-```yaml
-identity:
-  name: "Kayra Yavuz"
-  role: "Computer Engineering Student | Cloud, FinTech & Security Engineer"
-  location: "Istanbul / Remote"
-  interests: ["Distributed Systems", "Cloud-Native Infrastructure", "eBPF", "Post-Quantum Cryptography"]
-  current_focus:
-    - "Autonomous AI agent pipelines & distributed microservices"
-    - "NIST PQC (FIPS 203/204/205) side-channel leakage detection with Deep Learning"
-    - "FinTech platforms on GCP (Cloud Run, Kubernetes, Supabase)"
-```
+<div align="center">
+  <img src="https://raw.githubusercontent.com/KayraYavuz/KayraYavuz/main/assets/snake.svg" width="100%" alt="Kayra Contribution Snake" />
+</div>
 
 ---
 
-### 🛠️ Tech Stack & Ecosystem
+### 🔬 Experience & Cloud Certification Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">⚛️ CERN — European Organization for Nuclear Research</h3>
+      <p align="center"><b>Technical Student / Research Internship (Geneva, Switzerland)</b></p>
+      <ul>
+        <li><b>Constellation-DAQ Architecture:</b> Built and optimized low-latency distributed Data Acquisition (DAQ) pipelines for experimental detector setups.</li>
+        <li><b>Telemetry & Streaming:</b> Engineered high-throughput message ingestion with Kafka and ZeroMQ in C++ and Python.</li>
+        <li><b>Real-Time Instrumentation:</b> Designed telemetry aggregation and automated health monitoring for high-energy physics data channels.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">☁️ Google Cloud Platform (GCP)</h3>
+      <p align="center"><b>Google Certified Associate Cloud Engineer (ACE)</b></p>
+      <ul>
+        <li><b>Production Cloud Architecture:</b> End-to-end deployment of scalable containerized workloads using Google Kubernetes Engine (GKE) and Cloud Run.</li>
+        <li><b>Networking & Security:</b> Zero-trust IAM policies, VPC Service Controls, Cloud Armor, and automated Terraform CI/CD pipelines.</li>
+        <li><b>Cloud-Native Observability:</b> Deep monitoring via Prometheus, Grafana, and Google Cloud Operations Suite (Stackdriver).</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏢 Enterprise & Flagship Engineering Showcase
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏢 Goldora CRM</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Enterprise-Goldora_CRM-FFD700?style=for-the-badge&logo=salesforce&logoColor=black" />
+      </p>
+      <ul>
+        <li><b>Enterprise Architecture:</b> Full-scale Customer Relationship Management platform engineered for automated customer lifecycle management.</li>
+        <li><b>Pipeline Automation:</b> Sales funnel orchestration, dynamic contract tracking, multi-tenant RBAC security, and real-time analytical reporting.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📋 Master Group Task Manager</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Enterprise-Task_Manager-00F2FE?style=for-the-badge&logo=trello&logoColor=black" />
+      </p>
+      <ul>
+        <li><b>Operations Orchestration:</b> Enterprise task & resource management system built for multi-department project tracking.</li>
+        <li><b>Real-Time Collaboration:</b> WebSockets-powered synchronized Kanban workflows, role-based access control, and SLA deadline triggers.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎓 Academina</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/EdTech-Academina_Platform-00FF87?style=for-the-badge&logo=google-classroom&logoColor=black" />
+      </p>
+      <ul>
+        <li><b>Educational Ecosystem:</b> Interactive platform connecting students, mentors, and academic tracking workflows.</li>
+        <li><b>Smart Scheduling:</b> Automated curriculum milestone tracking, interactive resource delivery, and mentorship pipelines.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">💳 Safiron Pay (Hawale FinTech)</h3>
+      <p align="center">
+        <a href="https://github.com/KayraYavuz/Safiron-Hawale">
+          <img src="https://img.shields.io/badge/Repo-Safiron--Hawale-3ECF8E?style=for-the-badge&logo=github&logoColor=black" />
+        </a>
+      </p>
+      <ul>
+        <li><b>FinTech Infrastructure:</b> High-reliability payment engine hosted on GCP Cloud Run with Supabase real-time backend.</li>
+        <li><b>Hawale Reconciliation:</b> ACID-compliant double-entry ledger, transaction auditing, and cross-platform Flutter client.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🛡️ NIST Post-Quantum Cryptography & ML</h3>
+      <p align="center">
+        <a href="https://github.com/KayraYavuz/Post-Quantum-Cryptography-ML-">
+          <img src="https://img.shields.io/badge/Repo-Post--Quantum--Cryptography--ML--7928CA?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li><b>PyTorch DLSCA 1D-CNN:</b> Deep learning side-channel attack engine recovering ML-KEM secret keys (Guessing Entropy = 1.0).</li>
+        <li><b>Constant-Time Verification:</b> TVLA Welch's t-test and assembly analyzer for KyberSlash (CVE-2024-37880).</li>
+        <li><b>CycloneDX 1.6 CBOM:</b> Automated compliance auditor and real-time dashboard on FastAPI.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🔐 Smart Home & Yavuz Lock</h3>
+      <p align="center">
+        <a href="https://github.com/KayraYavuz/Smart-Home-App">
+          <img src="https://img.shields.io/badge/Repo-Smart--Home--App-EA4335?style=for-the-badge&logo=github&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li><b>IoT Hardware Integration:</b> BLE (Bluetooth Low Energy) embedded smart lock mechanism with cryptographic authentication.</li>
+        <li><b>Mobile Hub:</b> Flutter mobile app with real-time state synchronization, biometric unlock, and access logs.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🛠️ Tech Stack & Engineering Toolkit
 
 <div align="center">
 
-#### ☁️ Cloud, DevOps & Distributed Systems
+#### ☁️ Cloud, DevOps & Distributed Infrastructure
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -44,9 +145,9 @@ identity:
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+![Linux](https://img.shields.io/badge/Debian_Linux-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 
-#### 💻 Programming Languages & Runtimes
+#### 💻 Programming Languages & Systems
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -56,7 +157,7 @@ identity:
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-#### 🛡️ AI & Cryptographic Security
+#### 🛡️ AI & Security Frameworks
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
@@ -66,96 +167,14 @@ identity:
 
 ---
 
-### 🏆 Featured Projects & Engineering Showcase
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🛡️ NIST Post-Quantum Cryptography & ML</h3>
-      <p align="center">
-        <a href="https://github.com/KayraYavuz/Post-Quantum-Cryptography-ML-">
-          <img src="https://img.shields.io/badge/Repo-Post--Quantum--Cryptography--ML--00f2fe?style=for-the-badge&logo=github&logoColor=black" />
-        </a>
-      </p>
-      <ul>
-        <li><b>DLSCA 1D-CNN & LWE Distinguisher:</b> Deep learning side-channel attack engine recovering ML-KEM secret keys (Guessing Entropy = 1.0).</li>
-        <li><b>Constant-Time Verification:</b> TVLA Welch's t-test and assembly analyzer for KyberSlash (CVE-2024-37880).</li>
-        <li><b>CBOM & Live Service:</b> CycloneDX 1.6 compliance auditor and real-time glassmorphic dashboard on FastAPI.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">💳 Safiron Pay (FinTech Infrastructure)</h3>
-      <p align="center">
-        <a href="https://github.com/KayraYavuz/Safiron-Hawale">
-          <img src="https://img.shields.io/badge/Repo-Safiron--Hawale-00ff87?style=for-the-badge&logo=github&logoColor=black" />
-        </a>
-      </p>
-      <ul>
-        <li><b>Cloud Architecture:</b> Scalable microservices hosted on Google Cloud Run with real-time Supabase backend.</li>
-        <li><b>Financial Reliability:</b> ACID-compliant transaction pipelines, Hawale reconciliation engine, and biometric auth.</li>
-        <li><b>Cross-Platform:</b> Responsive mobile & web client powered by Flutter.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📡 Constellation-DAQ & Telemetry</h3>
-      <p align="center">
-        <a href="https://github.com/KayraYavuz/Constellation-DAQ">
-          <img src="https://img.shields.io/badge/Repo-Constellation--DAQ-ff007a?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <ul>
-        <li><b>High-Throughput DAQ:</b> Real-time data acquisition and stream telemetry inspired by CERN workflows.</li>
-        <li><b>Streaming Architecture:</b> Low-latency message queuing with Kafka, Prometheus instrumentation, and C++ kernels.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🔐 Smart Home & Yavuz Lock</h3>
-      <p align="center">
-        <a href="https://github.com/KayraYavuz/Smart-Home-App">
-          <img src="https://img.shields.io/badge/Repo-Smart--Home--App-a855f7?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <ul>
-        <li><b>IoT Hardware Integration:</b> BLE (Bluetooth Low Energy) embedded lock mechanism with zero-trust key exchange.</li>
-        <li><b>Mobile Control Hub:</b> Real-time device state synchronization and push alerts via Flutter.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📊 GitHub Activity & Analytics
+### 🔥 GitHub Streak & Performance
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=KayraYavuz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F2FE&icon_color=00FF87&text_color=E6EDF3" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KayraYavuz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F2FE&text_color=E6EDF3" height="175" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=KayraYavuz&theme=tokyonight&hide_border=true&background=0D1117&ring=00F2FE&fire=00FF87&currStreakLabel=00F2FE" />
-
-</div>
-
----
-
-### 🐍 Contribution Activity Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KayraYavuz/KayraYavuz/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KayraYavuz/KayraYavuz/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/KayraYavuz/KayraYavuz/output/github-contribution-grid-snake.svg">
-</picture>
-
+  <img src="https://streak-stats.demolab.com/?user=KayraYavuz&theme=tokyonight&hide_border=true&background=0D1117&ring=00F2FE&fire=00FF87&currStreakLabel=00F2FE" alt="Kayra Streak Stats" />
 </div>
 
 ---
 
 <p align="center">
-  <i>⚡ Engineered with passion by <a href="https://github.com/KayraYavuz">Kayra Yavuz</a> • Powered by Autonomous Workflows</i>
+  <i>⚡ Engineered with passion by <a href="https://github.com/KayraYavuz">Kayra Yavuz</a> • Cloud, FinTech, IoT & PQC</i>
 </p>
